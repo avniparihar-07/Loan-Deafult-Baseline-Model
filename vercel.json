@@ -4,7 +4,7 @@
   "framework": "vite",
   "build": {
     "env": {
-      "VITE_API_URL": "https://loan-default-backend-production.up.railway.app"
+      "VITE_API_URL": "https://loan-deafult-baseline-model.onrender.com"
     }
   }
 }
